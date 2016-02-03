@@ -1,5 +1,3 @@
-Welcome to the koauth Q&A or FAQ!
-
 * I want to use MySQL database for storing client credentials, can you assist me on how to achieve that?
 
 You'll have to implement this Persistence trait. You'll write how you read and write to MySQL. The definition and description of what the methods should do is pretty self-describing in the naming and comments.
